@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.quickgen-*
+.env*
+*.key
+*.log
+*.zip
+*.map
+onesyn.json
+credentials*
+.local-run/
+.DS_Store

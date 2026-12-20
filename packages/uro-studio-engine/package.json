@@ -1,0 +1,23 @@
+{
+  "name": "@uro/studio-engine",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./service": "./dist/host/service.js",
+    "./public-media": "./dist/host/public-media.js",
+    "./billing": "./dist/host/billing.js",
+    "./storage": "./dist/host/storage.js",
+    "./catalog": "./dist/shared/catalog.js",
+    "./prices": "./dist/shared/billing.js",
+    "./model-groups": "./dist/shared/model-groups.js",
+    "./model-selection": "./dist/shared/model-selection.js"
+  },
+  "dependencies": {
+    "zod": "4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.16.5",
+    "typescript": "^5.9.2"
+  }
+}
